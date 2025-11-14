@@ -487,6 +487,15 @@ def main():
         replace_existing=True
     )
     
+    # Calculate and show next scheduled run
+    now = datetime.now()
+    next_hour = (now + timedelta(hours=1)).replace(minute=0, second=0, microsecond=0)
+    if now.minute == 0 and now.second < 30:
+        next_hour = now.replace(minute=0, second=0, microsecond=0)
+    
+    print(f"⏰ Next scheduled run: {next_hour.strftime('%Y-%m-%d %H:%M:%S')}")
+    print(f"⏳ Waiting for next hour...\n")
+    
     try:
         # Start the scheduler (blocks until interrupted)
         scheduler.start()
