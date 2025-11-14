@@ -487,11 +487,6 @@ def main():
         replace_existing=True
     )
     
-    # Show next scheduled run
-    next_run = scheduler.get_jobs()[0].next_run_time
-    print(f"⏰ Next scheduled run: {next_run.strftime('%Y-%m-%d %H:%M:%S')}")
-    print(f"⏳ Waiting for next hour...\n")
-    
     try:
         # Start the scheduler (blocks until interrupted)
         scheduler.start()
