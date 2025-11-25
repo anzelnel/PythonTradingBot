@@ -92,7 +92,7 @@ class AlpacaPaperTrader:
             print(f"Error retrieving positions: {e}")
             return []
 
-    def close_profitable_positions(self, profit_threshold: float = PROFIT_THRESHOLD) -> List[str]:
+    def close_profitable_positions(self, profit_threshold: float = PROFIT_THRESHOLD, min_profit_amount: float = MIN_PROFIT_AMOUNT) -> List[str]:
         """Close positions with profit >= threshold, return list of closed symbols"""
         try:
             positions = self.get_open_positions()
