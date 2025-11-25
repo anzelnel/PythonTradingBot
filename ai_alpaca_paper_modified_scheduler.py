@@ -113,7 +113,7 @@ class AlpacaPaperTrader:
                     profit_dollars = (pos['entry_price'] - pos['current_price']) * pos['qty']
                 
                 # Check if either condition is met: percentage threshold OR minimum dollar amount
-                if pos['profit_pct'] >= (profit_threshold * 100) or profit_dollars >= MIN_PROFIT_AMOUNT:
+                if pos['profit_pct'] >= (profit_threshold * 100) or profit_dollars >= min_profit_amount:
                     try:
                         # Close the position
                         self.trading_client.close_position(pos['symbol'])
