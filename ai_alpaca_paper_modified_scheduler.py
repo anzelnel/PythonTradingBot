@@ -103,7 +103,7 @@ class AlpacaPaperTrader:
                 return closed_symbols
 
             print(f"\n{'='*50}")
-            print(f"Checking {len(positions)} open positions for {profit_threshold*100}%+ profit...")
+            print(f"Checking {len(positions)} open positions for {profit_threshold*100}%+ profit or ${MIN_PROFIT_AMOUNT}+ profit...")
             print(f"{'='*50}")
 
             for pos in positions:
