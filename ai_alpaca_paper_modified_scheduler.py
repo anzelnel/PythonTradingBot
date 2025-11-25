@@ -107,6 +107,11 @@ class AlpacaPaperTrader:
             print(f"{'='*50}")
 
             for pos in positions:
+                # Calculate profit in dollars
+                profit_dollars = (pos['current_price'] - pos['entry_price']) * pos['qty']
+                if pos['side'] == 'short':
+                    profit_dollars = (pos['entry_price'] - pos['current_price']) * pos['qty']
+                
                 if pos['profit_pct'] >= (profit_threshold * 100):
                     try:
                         # Close the position
