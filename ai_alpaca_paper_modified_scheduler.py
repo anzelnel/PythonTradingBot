@@ -132,7 +132,7 @@ class AlpacaPaperTrader:
             if closed_symbols:
                 print(f"\nClosed {len(closed_symbols)} profitable position(s)")
             else:
-                print(f"\nNo positions met the {profit_threshold*100}% profit threshold or ${MIN_PROFIT_AMOUNT} minimum profit")
+                print(f"\nNo positions met the {profit_threshold*100}% profit OR ${min_profit_amount} profit threshold")
 
             return closed_symbols
         except Exception as e:
