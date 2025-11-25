@@ -26,7 +26,8 @@ BAR_LIMIT = 168  # 7 days * 24 hours for hourly data
 TIMEFRAME_AMOUNT = 1
 TIMEFRAME_UNIT = TimeFrameUnit.Hour
 MARKET_CHECK_TIMEOUT = 180  # 3 minutes in seconds
-PROFIT_THRESHOLD = 0.03  # 3% profit threshold for closing positions
+PROFIT_THRESHOLD = 0.02  # 2% profit threshold for closing positions
+MIN_PROFIT_AMOUNT = 1.1  # Minimum profit amount in dollars for closing positions
 MIN_ACCOUNT_BALANCE = 20.0  # Minimum account balance to continue trading
 TRADE_AMOUNT_USD = 70.0  # Amount to invest per trade (adjust as needed)
 
