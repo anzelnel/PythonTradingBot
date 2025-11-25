@@ -121,7 +121,7 @@ class AlpacaPaperTrader:
                         print(f"✗ Failed to close {pos['symbol']}: {e}")
                 else:
                     print(f"  {pos['symbol']}: {pos['side'].upper()} | "
-                          f"Profit: {pos['profit_pct']:.2f}% (below threshold)")
+                          f"Profit: {pos['profit_pct']:.2f}% (${profit_dollars:.2f}) (below threshold)")
 
             if closed_symbols:
                 print(f"\nClosed {len(closed_symbols)} profitable position(s)")
