@@ -116,7 +116,7 @@ class AlpacaPaperTrader:
                         print(f"✓ CLOSED {pos['symbol']}: {pos['side'].upper()} | "
                               f"Entry: ${pos['entry_price']:.2f} | "
                               f"Current: ${pos['current_price']:.2f} | "
-                              f"Profit: {pos['profit_pct']:.2f}%")
+                              f"Profit: {pos['profit_pct']:.2f}% (${profit_dollars:.2f})")
                     except Exception as e:
                         print(f"✗ Failed to close {pos['symbol']}: {e}")
                 else:
